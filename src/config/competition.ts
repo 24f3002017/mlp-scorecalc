@@ -1,0 +1,23 @@
+export const competition = {
+  term: '2026T3',
+  termLabel: 'September 2026 Term',
+  topScore: 0.725,
+  leaderboardMax: 30,
+  submissionMax: 5,
+  notebookMax: 10,
+  milestoneMax: 5,
+  vivaMax: 50,
+  vivaMinimum: 25,
+  milestoneMinimum: 2,
+  bonusMax: 5,
+  submissionMinimum: 10,
+  topPercent: 20,
+  baseMax: 100,
+  latePenaltyPerWeek: 1,
+  registrationDeadline: 'November 1, 2026 at 11:59 PM IST',
+  theoryTerms: {
+    january: { label: 'January 2026 or earlier', cutoffDeadline: 'November 15, 2026', vivaDeadline: 'December 6, 2026', bonusEligible: false },
+    may: { label: 'May 2026', cutoffDeadline: 'November 15, 2026', vivaDeadline: 'December 6, 2026', bonusEligible: true },
+    september: { label: 'September 2026', cutoffDeadline: 'November 22, 2026', vivaDeadline: 'December 20, 2026', bonusEligible: true },
+  },
+} as const

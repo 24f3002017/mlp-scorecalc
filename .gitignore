@@ -1,0 +1,50 @@
+# Dependencies, builds and test output
+node_modules/
+dist/
+coverage/
+.vite/
+.cache/
+*.tsbuildinfo
+
+# Local configuration and credentials
+.env
+.env.*
+*.local
+.npmrc
+.netrc
+.git-credentials
+.aws/
+.ssh/
+.agents/
+.codex/
+secrets/
+credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# Private academic material
+private/
+private-documents/
+academic-documents/
+datasets/
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.ipynb
+
+# Temporary files, logs and OS metadata
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*.log
+.DS_Store
+Thumbs.db
